@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AQPress</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+  <a class="logo" href="#">AQPress</a>
+  <button id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
+  <nav id="nav"></nav>
+  <button id="lang" class="pill">EN</button>
+</header>
+<main>
+  <section class="hero">
+    <h1><span data-t="h1"></span><small data-t="h2"></small></h1>
+    <aside class="intro"><h3 data-t="introT"></h3><p data-t="introP"></p><a class="pill" href="#tool" data-t="start"></a></aside>
+    <div id="tool">
+      <label id="drop">
+        <input id="file" type="file" hidden>
+        <b id="toolName"></b>
+        <span data-t="drop"></span>
+        <em class="pill" data-t="pick"></em>
+        <small id="accept"></small>
+      </label>
+      <div id="job" hidden>
+        <p id="fileName"></p>
+        <label class="range"><span data-t="quality"></span> <output id="qv">70</output><input id="q" type="range" min="20" max="95" value="70"></label>
+        <progress id="bar" max="1" value="0"></progress>
+        <p id="status" role="status"></p>
+        <button id="go" class="pill" data-t="go"></button>
+        <a id="dl" class="pill" data-t="download" hidden></a>
+        <button id="reset" class="ghost" data-t="remove"></button>
+      </div>
+    </div>
+    <aside class="card"><h3 data-t="privT"></h3><ul><li data-t="p1"></li><li data-t="p2"></li><li data-t="p3"></li><li data-t="p4"></li></ul></aside>
+  </section>
+  <div class="strip" aria-hidden="true"><div><span>MP4</span><span>MP3</span><span>WAV</span><span>JPEG</span><span>PNG</span><span>PDF</span><span>DOCX</span><span>GIF</span><span>MP4</span><span>MP3</span><span>WAV</span><span>JPEG</span><span>PNG</span><span>PDF</span><span>DOCX</span><span>GIF</span><span>MP4</span><span>MP3</span><span>WAV</span><span>JPEG</span><span>PNG</span><span>PDF</span><span>DOCX</span><span>GIF</span><span>MP4</span><span>MP3</span><span>WAV</span><span>JPEG</span><span>PNG</span><span>PDF</span><span>DOCX</span><span>GIF</span></div></div>
+  <section class="all"><h2 data-t="allT"></h2><div id="grid"></div></section>
+  <section class="how">
+    <div><h2 data-t="howT"></h2><p data-t="howP"></p></div>
+    <ol><li><h3 data-t="s1"></h3><p data-t="s1p"></p></li><li><h3 data-t="s2"></h3><p data-t="s2p"></p></li><li><h3 data-t="s3"></h3><p data-t="s3p"></p></li></ol>
+  </section>
+</main>
+<footer data-t="foot"></footer>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
