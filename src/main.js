@@ -90,6 +90,7 @@ function closeMenus() {
   document.querySelectorAll('.menu.open').forEach((el) => el.classList.remove('open'));
 }
 $('burger').onclick = () => $('burger').setAttribute('aria-expanded', header.classList.toggle('open'));
+addEventListener('resize', () => { if (innerWidth > 900) closeMenus(); });
 addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeMenus(); document.activeElement.blur(); } });
 addEventListener('click', (e) => {
   const top = e.target.closest('.menu > button');
@@ -99,7 +100,7 @@ addEventListener('click', (e) => {
     return menu.classList.toggle('open', !open);
   }
   const pick = e.target.closest('[data-tool]');
-  if (!pick) { if (!e.target.closest('header')) closeMenus(); return; }
+  if (!pick) { if (!e.target.closest('.menu, nav, #burger')) closeMenus(); return; }
   if (busy) return;
   tool = tools.find((t) => t.id === pick.dataset.tool);
   clear();
